@@ -1,0 +1,9 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+main() {
+  local name="${1:-world}"
+  echo "hello, ${name}"
+}
+
+main "$@"
